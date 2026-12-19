@@ -31,7 +31,7 @@ describe("formatBytes", () => {
 
 describe("isAcceptedImage", () => {
   it("accepts supported extensions", () => {
-    for (const name of ["a.jpg", "b.PNG", "c.heic", "d.tiff", "e.avif", "f.gif"]) {
+    for (const name of ["a.jpg", "b.PNG", "c.avif", "d.gif"]) {
       expect(isAcceptedImage(new File([], name))).toBe(true);
     }
   });

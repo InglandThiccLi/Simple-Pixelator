@@ -7,11 +7,6 @@ import type { PixelateRequest, PixelateResult, PixelationAlgorithmAdapter } from
 /**
  * PIA-style (Pixelated Image Abstraction, Gerstner et al. 2012) converter.
  *
- * This is a TypeScript implementation of the PIA pipeline behind the common
- * adapter interface, following the blueprint's recommendation: the original
- * Rust repository depends on OpenBLAS which complicates a browser WASM build.
- * A Rust/WASM port can replace this module without touching the application.
- *
  * Pipeline:
  *  1. Bilateral filter — edge-preserving smoothing so cells get coherent colours.
  *  2. Superpixel-style cell abstraction — each output cell picks a representative

@@ -80,7 +80,7 @@ export function ImageGallery() {
           <span className="text-xs text-ink-faint">Processed images will appear here</span>
         </div>
       ) : (
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6">
+        <div className="overflow-y-auto max-h-[360px] grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6">
           {outputImages.map((image) => (
             <OutputCard key={image.id} image={image} />
           ))}

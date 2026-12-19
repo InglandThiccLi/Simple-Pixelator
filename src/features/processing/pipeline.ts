@@ -5,6 +5,7 @@ import { classifyImage } from "./classifier";
 import { recoverGrid, convertToPixelArt } from "@algorithms/xprite/adapter";
 import { piaAdapter } from "@algorithms/pia/adapter";
 import { snapToPalette, quantizeImage } from "./quantizer";
+import { removeBackground } from "./removeBackground";
 import { upscaleNearest } from "./resize";
 
 /**
@@ -91,6 +92,10 @@ export async function runPipeline(request: PipelineRequest): Promise<PipelineRes
         lowRes = result.image;
       }
     }
+  }
+
+  if (settings.backgroundRemoval) {
+    lowRes = removeBackground(lowRes, settings.backgroundRemovalMode);
   }
 
   const final = upscaleNearest(lowRes, upscale);

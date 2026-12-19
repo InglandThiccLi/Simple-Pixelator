@@ -1,4 +1,5 @@
 export type ProcessingMode = "ai-pixel-art" | "general";
+export type BackgroundRemovalMode = "connected" | "all";
 
 export const OUTPUT_SIZES = [8, 16, 32, 64, 128, 256, 512] as const;
 export type OutputSize = (typeof OUTPUT_SIZES)[number];
@@ -8,6 +9,8 @@ export type UpscaleFactor = (typeof UPSCALE_FACTORS)[number];
 
 export interface ProcessingSettings {
   mode: ProcessingMode;
+  backgroundRemoval: boolean;
+  backgroundRemovalMode: BackgroundRemovalMode;
   /** Palette id, or NO_PALETTE_ID for automatic quantization. */
   paletteId: string;
   /** Colour count for automatic quantization when paletteId is "none" (8–256). */
@@ -19,6 +22,8 @@ export interface ProcessingSettings {
 
 export const DEFAULT_SETTINGS: ProcessingSettings = {
   mode: "ai-pixel-art",
+  backgroundRemoval: false,
+  backgroundRemovalMode: "connected",
   paletteId: "none",
   colorCount: 32,
   outputSize: 64,

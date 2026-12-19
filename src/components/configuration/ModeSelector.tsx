@@ -17,7 +17,7 @@ export function ModeSelector() {
       <RadioGroup.Root
         value={mode}
         onValueChange={(value) => updateSettings({ mode: value as ProcessingMode })}
-        className="flex flex-col gap-1.5"
+        className="flex flex-col md:flex-row gap-1.5"
         aria-label="Processing mode"
       >
         {MODES.map((option) => (

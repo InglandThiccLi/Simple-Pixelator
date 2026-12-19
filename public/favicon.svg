@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 64 64" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <rect id="Artboard1" x="0" y="0" width="64" height="64" style="fill:none;"/>
+    <g id="Artboard11" affinity:id="Artboard1">
+        <path d="M32,62L32,2L47,2C55.279,2 62,8.721 62,17L62,47C62,55.279 55.279,62 47,62L32,62Z" style="fill:rgb(143,129,245);"/>
+        <g transform="matrix(1.064767,0,0,1.351974,4.05181,-8.080064)">
+            <path d="M40.336,7.456C48.111,7.456 54.423,12.427 54.423,18.551L54.423,40.74C54.423,46.864 48.111,51.835 40.336,51.835L12.161,51.835C4.385,51.835 -1.927,46.864 -1.927,40.74L-1.927,18.551C-1.927,12.427 4.385,7.456 12.161,7.456L40.336,7.456Z" style="fill:rgb(143,129,245);fill-opacity:0;stroke:rgb(143,129,245);stroke-width:2.05px;"/>
+        </g>
+        <g transform="matrix(1.123153,0,0,1.123153,-24.735605,22.308148)">
+            <text x="25.15px" y="21.454px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:37.098px;fill:rgb(143,129,245);">S</text>
+        </g>
+        <g transform="matrix(1,0,0,1,1,0)">
+            <g transform="matrix(1,0,0,1,-0.616943,6.792364)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-0.616943,13.81835)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-0.616943,13.792364)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-0.616943,20.786014)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,6.370358,6.792364)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,13.396345,6.792364)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,6.370358,20.786014)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,13.383057,20.786014)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,17.383057,13.792364)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-0.616943,27.792364)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-0.616943,34.792364)">
+                <rect x="36.617" y="9.208" width="4.013" height="4.013" style="fill:white;"/>
+            </g>
+        </g>
+    </g>
+</svg>

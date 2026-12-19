@@ -39,11 +39,7 @@ export const ACCEPTED_IMAGE_EXTENSIONS = [
   ".png",
   ".webp",
   ".avif",
-  ".gif",
-  ".heic",
-  ".heif",
-  ".tif",
-  ".tiff",
+  ".gif"
 ];
 
 export function isAcceptedImage(file: File): boolean {

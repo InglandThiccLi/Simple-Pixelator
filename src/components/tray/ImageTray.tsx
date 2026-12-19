@@ -115,7 +115,7 @@ export function ImageTray() {
 
       <div
         {...getRootProps()}
-        className={`rounded-xl border-2 border-dashed p-3 transition-colors ${
+        className={`overflow-y-auto max-h-[360px] rounded-xl border-2 border-dashed p-3 transition-colors ${
           isDragActive ? "border-accent bg-accent-soft/40" : "border-white/10"
         }`}
       >
@@ -133,24 +133,28 @@ export function ImageTray() {
             </svg>
             <span className="text-sm font-medium">{isDragActive ? "Drop to add" : "Drop images here"}</span>
             <span className="text-xs text-ink-faint">Or click to browse your device</span>
+            <span className="text-xs text-ink-faint">(JPG, PNG, WebP, AVIF, GIF (first frame))</span>
           </button>
         ) : (
-          <>
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6">
-              {inputImages.map((image) => (
-                <InputCard key={image.id} image={image} />
-              ))}
-            </div>
-            <button
-              type="button"
-              onClick={open}
-              className="mt-3 w-full rounded-lg border border-dashed border-white/10 py-2 text-xs text-ink-faint hover:border-accent hover:text-ink"
-            >
-              {isDragActive ? "Drop to add more (JPG, PNG, WebP, AVIF, GIF (first frame), HEIC, TIFF)" : "+ Drop or click to add more images (JPG, PNG, WebP, AVIF, GIF (first frame), HEIC, TIFF)"}
-            </button>
-          </>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6">
+            {inputImages.map((image) => (
+              <InputCard key={image.id} image={image} />
+            ))}
+          </div>
         )}
       </div>
+      {
+        inputImages.length !== 0 ? (
+          <button
+            type="button"
+            onClick={open}
+            className="mt-3 w-full rounded-lg border border-dashed border-white/10 py-2 text-xs text-ink-faint hover:border-accent hover:text-ink"
+          >
+            {isDragActive ? "Drop to add more (JPG, PNG, WebP, AVIF, GIF (first frame))" : "+ Drop or click to add more images (JPG, PNG, WebP, AVIF, GIF (first frame))"}
+          </button>
+        ) : (<></>)
+      }
+      
     </section>
   );
 }
