@@ -9,7 +9,7 @@ export function Header() {
           </h1>
         </div>
         <div className="flex items-center justify-center sm:justify-start gap-3">
-          <a href="https://github.com/InglandThiccLi" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/InglandThiccLi/Simple-Pixelator" target="_blank" rel="noopener noreferrer">
             <img src="./public/github_logo_dark.png" alt="GitHub Logo" className="inline-block h-8" />
           </a>
           <a href="https://ko-fi.com/caryme" target="_blank" rel="noopener noreferrer">
